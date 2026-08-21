@@ -1,0 +1,7 @@
+interface:
+  display_name: "DeepSeek Multi-Agent"
+  short_description: "Run Codex multi-agent on DeepSeek via the 8787 proxy"
+  default_prompt: "Use $multi-agent-deepseek to decompose this task, delegate independent slices to DeepSeek subagents (worker, Executor, Explorer, Reviewer, Vision) with fork_turns=none, and review the results."
+
+policy:
+  allow_implicit_invocation: true
